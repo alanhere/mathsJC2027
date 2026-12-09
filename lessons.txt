@@ -158,3 +158,10 @@ summary: We started looking at ratios today.
 homework: Please answer the worksheet attached below on 'ratio word problems'.
 photos: 2026-11-26-21.jpg, 2026-11-26-22.jpg, 2026-11-26-23.jpg
 hidehomework: yes
+
+date: 2026-11-30
+title: Ratio continued
+topic: number
+summary: Conitnued with ratios
+homework: For homework please complete Q7-11 pg. 231 of textbook
+photos: 2026-11-30-1.jpg

@@ -133,3 +133,12 @@ homework: complete question 3 on the worksheet we were using in class.
 photos: 2026-11-12-1.jpg
 hidehomework: yes
 video: https://www.youtube.com/watch?v=0tV9bcGM4hA
+
+date: 2026-11-23
+title: Add and subtract Algebraic Fractions
+topic: Algebra
+summary: We first recapped how we add and substracted normal fractions. We then looked at fractions that had algebra in them.
+homework: Homework Q1, Q2, Q3,Q4 and Q6. Do not do Q5.
+photos: 2026-11-23-1.jpg
+hidehomework: yes
+video: Algebraic Fractions | https://www.loom.com/share/ff3f52104fa84f3389c83ecdd8257b6c?sid=96a0a666-4cd4-41b3-ac62-42601cfb4d95

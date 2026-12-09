@@ -150,3 +150,11 @@ summary: We reviewed the homework and did the homework questions. In the second 
 homework: Do the 4 algebraic fractions what were on the board (see attached). Go through your exam with the marking scheme and figure out where you made mistakes.
 photos: 2026-11-26-1.jpg, 2026-11-26-2.jpg, 2026-11-26-3.jpg, 2026-11-26-4.jpg, 2026-11-26-5.jpg, 2026-11-26-6.jpg, 2026-11-26-7.jpg, 2026-11-26-8.jpg, 2026-11-26-9.jpg, 2026-11-26-10.jpg, 2026-11-26-11.jpg, 2026-11-26-12.jpg, 2026-11-26-13.jpg, 2026-11-26-14.jpg, 2026-11-26-15.jpg, 2026-11-26-16.jpg, 2026-11-26-17.jpg, 2026-11-26-18.jpg, 2026-11-26-19.jpg, 2026-11-26-20.jpg
 hidehomework: yes
+
+date: 2026-11-26
+title: Ratio
+topic: number
+summary: We started looking at ratios today.
+homework: Please answer the worksheet attached below on 'ratio word problems'.
+photos: 2026-11-26-21.jpg, 2026-11-26-22.jpg, 2026-11-26-23.jpg
+hidehomework: yes

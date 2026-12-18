@@ -188,3 +188,12 @@ summary: We looked at functions and the use of function machines to create an ou
 homework: Please complete pg 359 Q1-5
 photos: 2026-12-14-1.jpg
 video: function machines | https://youtu.be/akj9L0HaTY4?si=ssgW0a4vOgqN7dJO
+
+date: 2026-12-18
+title: Graphing Functions
+topic: FUNCTIONS
+summary: We looked at what made a function. We started to graph linear functions and quadratic functions.
+homework: Complete the next three graphs in your Functions notes. If you were absent or need a reminder of the calculator method, please watch the YouTube video attached. I have also attached the first linear graph example we completed in class today to help guide you. Plot the points and draw each graph. Find the x and y values for each function using either: The calculator method The algebraic method (substitution) (put the x value in the function
+photos: 2026-12-18-1.jpg, 2026-12-18-2.jpg, 2026-12-18-3.jpg, 2026-12-18-4.jpg
+video: Plot a linear function | https://youtu.be/VM3i6-gvKSA?si=pM788hdmHK8C6MOr
+video: Plot a quadratic function(graph) | https://youtu.be/fV6zQwIMUx8?si=t3EbElXTVbSFOlY_

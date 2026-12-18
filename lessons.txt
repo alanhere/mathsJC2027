@@ -180,3 +180,11 @@ summary: We completed the final constructons 12 to 15
 homework: Practice all the contructions. Do one a day
 hidehomework: yes
 video: playlist of constructions |https://youtube.com/playlist?list=PLNkwY0-w8e3vAUyFb8JzmxznU5ybf4h_U&si=_KUCx-Jj5AoYM7Q0
+
+date: 2026-12-14
+title: Function Machines
+topic: FUNCTIONS
+summary: We looked at functions and the use of function machines to create an output from an input.
+homework: Please complete pg 359 Q1-5
+photos: 2026-12-14-1.jpg
+video: function machines | https://youtu.be/akj9L0HaTY4?si=ssgW0a4vOgqN7dJO

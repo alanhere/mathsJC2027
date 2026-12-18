@@ -197,3 +197,5 @@ homework: Complete the next three graphs in your Functions notes. If you were ab
 photos: 2026-12-18-1.jpg, 2026-12-18-2.jpg, 2026-12-18-3.jpg, 2026-12-18-4.jpg
 video: Plot a linear function | https://youtu.be/VM3i6-gvKSA?si=pM788hdmHK8C6MOr
 video: Plot a quadratic function(graph) | https://youtu.be/fV6zQwIMUx8?si=t3EbElXTVbSFOlY_
+video: Use calculator to find table of values | https://youtu.be/m_jKZY4Q2oA?si=ta8Y31Hc6r-rluf3
+

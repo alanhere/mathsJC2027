@@ -199,3 +199,10 @@ video: Plot a linear function | https://youtu.be/VM3i6-gvKSA?si=pM788hdmHK8C6MOr
 video: Plot a quadratic function(graph) | https://youtu.be/fV6zQwIMUx8?si=t3EbElXTVbSFOlY_
 video: Use calculator to find table of values | https://youtu.be/m_jKZY4Q2oA?si=ta8Y31Hc6r-rluf3
 
+
+date: 2026-12-21
+title: NETs of 3d objects
+topic: area volume
+summary: Today, we created 3d solids out of their NETS. Cube, Prisms, Cylinder and Rectangular prisms.
+photos: 2026-12-21-1.jpg, 2026-12-21-2.jpg, 2026-12-21-3.jpg, 2026-12-21-4.jpg, 2026-12-21-5.jpg
+video: NETs of 3D shapes | https://youtu.be/s7GrS0b3FRw?si=9mdD4oDeSBa7D3oO
